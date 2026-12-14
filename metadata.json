@@ -1,0 +1,6 @@
+{
+  "name": "Walking Dead: Last Light",
+  "description": "A mobile-first portrait first-person zombie shooting gallery set in a foggy dead swamp with dynamic horror audio and real-time shared rounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
